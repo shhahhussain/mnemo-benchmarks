@@ -2,6 +2,13 @@
 
 The headline number uses the official LongMemEval evaluation prompts (the paper's per-question-type yes/no judge). We also report a stricter in-house exact-match gate as a conservative cross-check: a question is correct only when the frozen judge scores it exactly 1.0. Both use the same `gpt-4o-mini` judge, held fixed, so they are directly comparable.
 
+## 2026-07-03 - Retrieval recall (99.2% R@5), added here in January 2027
+
+- Session-level `recall_any@5` on all 500 questions: 496/500 = 99.2%, no reranker and no LLM during search. This measures search only. The answer accuracy numbers below do not change.
+- First published on 2026-07-03 on the Mnemo blog, which is now offline.
+- Totals and category results: `results/longmemeval-s-retrieval-2026-07-03-summary.json`.
+- Method: [methodology/retrieval-recall.md](methodology/retrieval-recall.md). Scoring script: `scripts/retrieval_recall.py`.
+
 ## 2026-06-27 - Official LongMemEval prompts (85.2%, gpt-4o-mini judge) — headline
 
 - Scored the 2026-06-15 answers under the original LongMemEval evaluation prompts (`evaluate_qa.py` `get_anscheck_prompt`, verbatim), judge model `gpt-4o-mini`, temperature 0: 426/500 = 85.2%. This is the headline number.
