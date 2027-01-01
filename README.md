@@ -2,6 +2,8 @@
 
 Mnemo is a long-term memory layer for AI agents (https://mnemohq.com). On LongMemEval-S it scores **85.2% (426/500) under the official LongMemEval evaluation prompts** (judge model `gpt-4o-mini`), and **80.8% (404/500)** under a stricter in-house exact-match gate (same `gpt-4o-mini` judge, score==1.0). Same answers in both cases — only the scoring rubric differs.
 
+Its search finds the right session in the first 5 results for **99.2% (496/500)** of the same questions, without a reranker. This is retrieval recall: it measures search, not the final answer. See [methodology/retrieval-recall.md](methodology/retrieval-recall.md).
+
 This repository contains the methodology and results behind those numbers. It does not contain the Mnemo engine source code — results and reproduction details only.
 
 ## Result (official LongMemEval prompts)

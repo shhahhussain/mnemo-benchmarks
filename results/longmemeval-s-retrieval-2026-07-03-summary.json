@@ -1,0 +1,77 @@
+{
+  "benchmark": "LongMemEval-S",
+  "metric": "session-level recall_any@k",
+  "dataset_file": "longmemeval_s_cleaned.json (2025-09 cleaned release)",
+  "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+  "run_date": "2026-07-03",
+  "system_under_test": "Mnemo search on a local server: vector + keyword, reciprocal rank fusion, OpenAI text-embedding-3-small. No router, fact search, graph search or reranker.",
+  "request": {
+    "mode": "fast",
+    "searchMode": "memories",
+    "intentOverride": "simple_recall",
+    "limit": 50
+  },
+  "recall_any": {
+    "r_at_1": {
+      "found": 470,
+      "total": 500,
+      "percent": 94.0
+    },
+    "r_at_3": {
+      "found": 493,
+      "total": 500,
+      "percent": 98.6
+    },
+    "r_at_5": {
+      "found": 496,
+      "total": 500,
+      "percent": 99.2
+    },
+    "r_at_10": {
+      "found": 496,
+      "total": 500,
+      "percent": 99.2
+    }
+  },
+  "r_at_5_by_category": {
+    "knowledge-update": {
+      "found": 78,
+      "total": 78,
+      "percent": 100.0
+    },
+    "multi-session": {
+      "found": 133,
+      "total": 133,
+      "percent": 100.0
+    },
+    "single-session-assistant": {
+      "found": 52,
+      "total": 56,
+      "percent": 92.9
+    },
+    "single-session-preference": {
+      "found": 30,
+      "total": 30,
+      "percent": 100.0
+    },
+    "single-session-user": {
+      "found": 70,
+      "total": 70,
+      "percent": 100.0
+    },
+    "temporal-reasoning": {
+      "found": 133,
+      "total": 133,
+      "percent": 100.0
+    }
+  },
+  "r_at_5_by_pieces_fetched": {
+    "5": 490,
+    "10": 495,
+    "15": 495,
+    "20": 496,
+    "50": 496
+  },
+  "questions_with_full_history_loaded": 461,
+  "r_at_5_percent_on_full_history": 99.6
+}
